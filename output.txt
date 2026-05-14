@@ -1,0 +1,7 @@
+Testcase 1: {'prediction': '>50K', 'conf_score': 0.7136814659020043}
+Testcase 2: {'prediction': '>50K', 'conf_score': 0.6329807487863841}
+Testcase 3: {'prediction': '>50K', 'conf_score': 0.5487829310371973}
+
+
+Explaination
+Using Logistic Regression with class balancing increases sensitivity towards the minority class, which results in higher predicted probabilities for >50K. With a threshold of 0.5, all test cases are classified as >50K
